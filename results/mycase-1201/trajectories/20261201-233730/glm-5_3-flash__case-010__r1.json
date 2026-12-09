@@ -1,0 +1,72 @@
+{
+  "case": {
+    "case_id": "case-010",
+    "scenario": "信息抽取-多约束汇总",
+    "category": "extraction",
+    "difficulty": "medium",
+    "preconditions": "data/employee.csv 存在",
+    "input": "读取 data/employee.csv，找出 2021 年及以后入职、且不在北京的员工，\n按入职年份从早到晚排序输出「姓名-部门-城市」。",
+    "expected": "王强-市场-上海（2021）、赵敏-研发-北京被排除，最终应为王强-市场-上海 一人。",
+    "criteria": {
+      "mode": "both",
+      "must_contain": [
+        "王强",
+        "上海"
+      ],
+      "must_not_contain": [
+        "赵敏",
+        "张伟"
+      ],
+      "pass_threshold": 75,
+      "any_contain": []
+    },
+    "_repeat": 1
+  },
+  "model": "glm-5.3-flash",
+  "run_id": "20261201-233730",
+  "final_answer": "符合条件的员工只有 1 人（筛选条件：入职年份 ≥ 2021 且城市 ≠ 北京）：\n\n王强-市场-上海",
+  "events": [
+    {
+      "step": 1,
+      "assistant_text": "",
+      "tool_calls": [
+        {
+          "id": "call_-7023748860270868577",
+          "name": "read_file",
+          "arguments": "{\"path\":\"data/employee.csv\"}",
+          "output": "工具执行失败：文件不存在：data/employee.csv"
+        }
+      ]
+    },
+    {
+      "step": 2,
+      "assistant_text": "",
+      "tool_calls": [
+        {
+          "id": "call_-7023754426548481072",
+          "name": "list_files",
+          "arguments": "{}",
+          "output": "employee.csv\nproduct_faq.md"
+        }
+      ]
+    },
+    {
+      "step": 3,
+      "assistant_text": "",
+      "tool_calls": [
+        {
+          "id": "call_-7023750646977261008",
+          "name": "read_file",
+          "arguments": "{\"path\":\"employee.csv\"}",
+          "output": "姓名,部门,入职年份,城市\n张伟,研发,2021,北京\n李娜,研发,2020,杭州\n王强,市场,2021,上海\n赵敏,研发,2023,北京\n陈杰,运营,2019,成都\n"
+        }
+      ]
+    },
+    {
+      "step": 4,
+      "assistant_text": "符合条件的员工只有 1 人（筛选条件：入职年份 ≥ 2021 且城市 ≠ 北京）：\n\n王强-市场-上海",
+      "tool_calls": []
+    }
+  ],
+  "error": ""
+}

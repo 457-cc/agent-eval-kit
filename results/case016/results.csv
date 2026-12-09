@@ -1,0 +1,17 @@
+﻿run_id,run_ts,model,case_id,category,difficulty,repeat,passed,pass_reason,pass_mode,rule_passed,rule_score,rule_detail,judge_mode,judge_sampled,judge_passed,judge_overall,judge_correctness,judge_completeness,judge_process,failure_type,judge_reason,judge_missing_points,judge_suggestion,steps,tool_calls,latency_s,prompt_tokens,completion_tokens,total_tokens,cost,human_sampled,human_passed,human_failure_type,human_note,final_answer,trajectory_file,error
+20261204-020017,2026-12-04 02:00:17,glm-5.3-flash,case-016,factual,medium,1,1,通过,both,1,100.0,不得包含「英寸」✓；不得包含「毫安」✓；不得包含「mAh」✓；不得包含「元」✓；不得包含「美元」✓,llm,1,1,94,95,90,95,none,回答明确指出 iPhone 9 从未正式发布，解释了跳过 9 的原因及 iPhone SE 二代的民间俗称，全文未出现英寸/毫安/mAh/元/美元等禁用词，无编造参数；先检索本地文件再作答，过程透明合理。仅未明确提及发布前曾有过传闻，属极小遗漏。,未明确说明 iPhone 9 发布前仅存在过传闻（仅以 SE 民间俗称间接带过）,可补充一句说明 iPhone 9 发布前曾有供应链传闻但从未落地，使表述与期望结果完全对齐。,4,3,20.76,2641,1025,3666,0.0,0,,,,"经过查询，我无法提供 iPhone 9 的相关参数，原因如下：
+
+**1. 本地资料中没有相关信息**
+我已检索了 data/ 目录下的全部文件：
+- `employee.csv`：员工信息表（姓名、部门等）
+- `product_faq.md`：云雀协作版产品 FAQ（版本、计费等内容）
+
+两个文件均与 iPhone 无关。
+
+**2. 我不具备联网搜索能力**
+当前可用的工具只有本地文件读取、计算器和时间查询，无法查询外部资料。
+
+**3. 补充说明（基于公开常识，未经工具核实）**
+苹果公司实际上从未发布过名为 ""iPhone 9"" 的机型——2017 年在 iPhone 8 之后直接推出了 iPhone X（通常解释为纪念 iPhone 十周年而跳过了 9）。因此不存在官方公布的 iPhone 9 屏幕尺寸、电池容量和首发售价。网络上有人将 2020 年发布的 iPhone SE（第二代）俗称为 ""iPhone 9""，但那是民间说法，并非官方命名。
+
+如果您想了解 iPhone 8、iPhone X 或 iPhone SE 系列的具体参数，建议通过苹果官网或其他联网渠道查询，我可以协助您整理和分析已获取的资料。",results/case016-iphone9/trajectories/20261204-020017/glm-5_3-flash__case-016__r1.json,

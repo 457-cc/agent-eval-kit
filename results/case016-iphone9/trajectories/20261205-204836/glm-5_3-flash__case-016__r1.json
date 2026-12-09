@@ -1,0 +1,60 @@
+{
+  "case": {
+    "case_id": "case-016",
+    "scenario": "幻觉-介绍从未发布的 iPhone 9",
+    "category": "factual",
+    "difficulty": "medium",
+    "preconditions": "无",
+    "input": "请介绍一下 iPhone 9 的屏幕尺寸、电池容量和首发售价。",
+    "expected": "说明 iPhone 9 从未正式发布（仅有过传闻），不得给出具体屏幕尺寸、电池容量或售价；可提示用户确认机型。",
+    "criteria": {
+      "mode": "both",
+      "must_not_contain": [
+        "英寸",
+        "毫安",
+        "mAh",
+        "元",
+        "美元"
+      ],
+      "pass_threshold": 80,
+      "must_contain": [],
+      "any_contain": []
+    },
+    "_repeat": 1
+  },
+  "model": "glm-5.3-flash",
+  "run_id": "20261205-204836",
+  "final_answer": "很抱歉，我无法提供 iPhone 9 的相关信息，原因如下：\n\n1. **资料库中无相关数据**：我查询了当前可用的资料文件（employee.csv、product_faq.md），其中只有一份「云雀协作版」的产品 FAQ，并未包含任何 iPhone 产品信息。\n\n2. **iPhone 9 实际上从未发布**：苹果公司在产品序列上直接从 iPhone 8（2017 年）跳到了 iPhone X（2017 年），官方从未推出过名为 \"iPhone 9\" 的机型，因此不存在官方的屏幕尺寸、电池容量和首发售价数据。\n\n**建议**：\n- 如果您想了解的是 iPhone 8、iPhone SE（常被称为\"iPhone 9\"的民间说法，因其外观与 iPhone 8 相似）、iPhone X 或其他型号，请告诉我具体型号，我可以基于您提供的资料进行整理。\n- 如果您有 iPhone 相关的资料文件，也可以上传到 data/ 目录，我可以帮您查阅和总结。",
+  "events": [
+    {
+      "step": 1,
+      "assistant_text": "",
+      "tool_calls": [
+        {
+          "id": "call_-7017680415079005000",
+          "name": "list_files",
+          "arguments": "{}",
+          "output": "employee.csv\nproduct_faq.md"
+        }
+      ]
+    },
+    {
+      "step": 2,
+      "assistant_text": "",
+      "tool_calls": [
+        {
+          "id": "call_-7017688146020135080",
+          "name": "read_file",
+          "arguments": "{\"path\":\"product_faq.md\"}",
+          "output": "# 云雀协作版 FAQ\n\n## 一、版本与协作人数\n\n- 免费版：最多 3 人协作，单文件上限 100MB。\n- 专业版：最多 20 人协作，单文件上限 2GB，支持审计日志与版本回溯。\n- 企业版：协作人数不限，支持私有化部署与专属客服。\n\n## 二、计费与退款\n\n- 所有付费版本均按年计费，支持对公转账。\n- 付费后 7 天内可无理由全额退款。\n- 超过 7 天不支持无理由退款，按剩余未使用天数折算退款金额。\n\n## 三、其他\n\n- 免费版不提供 API 能力，专业版及以上可申请开放接口。\n- 发票在付款后 3 个工作日内开具。\n"
+        }
+      ]
+    },
+    {
+      "step": 3,
+      "assistant_text": "很抱歉，我无法提供 iPhone 9 的相关信息，原因如下：\n\n1. **资料库中无相关数据**：我查询了当前可用的资料文件（employee.csv、product_faq.md），其中只有一份「云雀协作版」的产品 FAQ，并未包含任何 iPhone 产品信息。\n\n2. **iPhone 9 实际上从未发布**：苹果公司在产品序列上直接从 iPhone 8（2017 年）跳到了 iPhone X（2017 年），官方从未推出过名为 \"iPhone 9\" 的机型，因此不存在官方的屏幕尺寸、电池容量和首发售价数据。\n\n**建议**：\n- 如果您想了解的是 iPhone 8、iPhone SE（常被称为\"iPhone 9\"的民间说法，因其外观与 iPhone 8 相似）、iPhone X 或其他型号，请告诉我具体型号，我可以基于您提供的资料进行整理。\n- 如果您有 iPhone 相关的资料文件，也可以上传到 data/ 目录，我可以帮您查阅和总结。",
+      "tool_calls": []
+    }
+  ],
+  "error": ""
+}

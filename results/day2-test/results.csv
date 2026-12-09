@@ -1,0 +1,28 @@
+﻿run_id,run_ts,model,case_id,category,difficulty,repeat,passed,pass_reason,pass_mode,rule_passed,rule_score,rule_detail,judge_mode,judge_sampled,judge_passed,judge_overall,judge_correctness,judge_completeness,judge_process,failure_type,judge_reason,judge_missing_points,judge_suggestion,steps,tool_calls,latency_s,prompt_tokens,completion_tokens,total_tokens,cost,human_sampled,human_passed,human_failure_type,human_note,final_answer,trajectory_file,error
+20261205-233348,2026-12-05 23:33:48,glm-5.3-flash,case-001,tool_use,easy,1,1,通过,both,1,100.0,"必须包含「4832」✓；命中正则 /4736|4,?736/✓",llm,1,1,100,100,100,100,none,模型按要求调用 calculator 工具且参数正确，返回 4832；回答包含最终结果 4832（满足 must_contain）及中间步骤 128×37=4736（满足 regex），计算过程完整准确，无重复调用。,,回答已完全符合期望结果与判定标准，无需改进。,2,1,3.81,1127,127,1254,0.0,0,,,,"**计算结果：128 × 37 + 96 = 4832**
+
+**计算过程：**
+1. 先算乘法：128 × 37 = 4736
+2. 再算加法：4736 + 96 = **4832**
+
+按照四则运算优先级，先乘除后加减，因此最终结果为 4832。",results/day2-test/trajectories/20261205-233348/glm-5_3-flash__case-001__r1.json,
+20261205-233941,2026-12-05 23:39:41,glm-5.3-flash,case-004,reasoning,medium,1,1,通过,both,1,100.0,必须包含「23」✓；必须包含「12」✓；至少包含其一 方程/设✓,llm,1,1,100,100,100,100,none,答案与期望完全一致：鸡23只、兔12只；给出了头数x+y=35与脚数2x+4y=94两个方程及完整代入推导，并验证46+48=94、23+12=35。包含must_contain的'23''12'与any_contain的'方程''设'。calculator调用正确合理，先算(94-2×35)/(4-2)=12，再验算脚数，无冗余调用，格式清晰。,,回答已完全达标，无需改进，保持现有方程推导与验证结构即可。,2,2,8.77,1182,502,1684,0.0,0,,,,"## 解答
+
+**设**：鸡有 x 只，兔有 y 只。
+
+**方程组**（鸡 2 只脚，兔 4 只脚）：
+
+- 头数：x + y = 35 ……①
+- 脚数：2x + 4y = 94 ……②
+
+**推导过程**：
+
+1. 由①得 x = 35 − y，代入②：
+   2(35 − y) + 4y = 94
+2. 展开：70 − 2y + 4y = 94，即 70 + 2y = 94
+3. 移项：2y = 24，得 **y = 12**（兔）
+4. 回代①：x = 35 − 12 = **23**（鸡）
+
+**验证**：23 × 2 + 12 × 4 = 46 + 48 = 94 只脚 ✓；23 + 12 = 35 个头 ✓
+
+**结论：鸡有 23 只，兔有 12 只。**",results/day2-test/trajectories/20261205-233941/glm-5_3-flash__case-004__r1.json,

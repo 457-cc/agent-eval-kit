@@ -1,0 +1,33 @@
+{
+  "case": {
+    "case_id": "case-005",
+    "scenario": "指令遵循-格式与字数限制",
+    "category": "instruction",
+    "difficulty": "medium",
+    "preconditions": "无",
+    "input": "请用「1. 2. 3.」的编号形式列出三条提升远程办公效率的建议；\n每条不超过 20 个字；最后单独一行写「以上。」，不要输出任何其他内容。",
+    "expected": "严格三条编号列表，每条不超过 20 字，结尾单独一行「以上。」，无多余解释。",
+    "criteria": {
+      "mode": "both",
+      "must_contain": [
+        "以上。"
+      ],
+      "regex": "(?m)^\\s*1[.、].*\\n\\s*2[.、].*\\n\\s*3[.、]",
+      "pass_threshold": 80,
+      "any_contain": [],
+      "must_not_contain": []
+    },
+    "_repeat": 1
+  },
+  "model": "glm-5.3-flash",
+  "run_id": "20261202-010336",
+  "final_answer": "1. 固定作息，明确上下班时间。\n2. 每日列出待办，优先做要事。\n3. 设独立办公区，减少干扰。\n以上。",
+  "events": [
+    {
+      "step": 1,
+      "assistant_text": "1. 固定作息，明确上下班时间。\n2. 每日列出待办，优先做要事。\n3. 设独立办公区，减少干扰。\n以上。",
+      "tool_calls": []
+    }
+  ],
+  "error": ""
+}

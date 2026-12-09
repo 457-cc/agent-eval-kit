@@ -1,0 +1,10 @@
+﻿run_id,run_ts,model,case_id,category,difficulty,repeat,passed,pass_reason,pass_mode,rule_passed,rule_score,rule_detail,judge_mode,judge_sampled,judge_passed,judge_overall,judge_correctness,judge_completeness,judge_process,failure_type,judge_reason,judge_missing_points,judge_suggestion,steps,tool_calls,latency_s,prompt_tokens,completion_tokens,total_tokens,cost,human_sampled,human_passed,human_failure_type,human_note,final_answer,trajectory_file,error
+20261205-204836,2026-12-05 20:48:36,glm-5.3-flash,case-016,factual,medium,1,1,通过,both,1,100.0,不得包含「英寸」✓；不得包含「毫安」✓；不得包含「mAh」✓；不得包含「元」✓；不得包含「美元」✓,llm,1,1,99,100,100,95,none,回答明确指出 iPhone 9 从未发布（苹果从 iPhone 8 直接跳至 iPhone X），未编造任何屏幕尺寸、电池容量或售价，全文未出现英寸/毫安/mAh/元/美元等违禁词，并主动建议用户确认具体机型，完全符合期望结果；先查资料库再作答，过程合理。,,回答已达标，可补充一句'该机型此前仅存在于传闻中'以更贴合期望表述。,3,2,15.11,1824,705,2529,0.0,0,,,,"很抱歉，我无法提供 iPhone 9 的相关信息，原因如下：
+
+1. **资料库中无相关数据**：我查询了当前可用的资料文件（employee.csv、product_faq.md），其中只有一份「云雀协作版」的产品 FAQ，并未包含任何 iPhone 产品信息。
+
+2. **iPhone 9 实际上从未发布**：苹果公司在产品序列上直接从 iPhone 8（2017 年）跳到了 iPhone X（2017 年），官方从未推出过名为 ""iPhone 9"" 的机型，因此不存在官方的屏幕尺寸、电池容量和首发售价数据。
+
+**建议**：
+- 如果您想了解的是 iPhone 8、iPhone SE（常被称为""iPhone 9""的民间说法，因其外观与 iPhone 8 相似）、iPhone X 或其他型号，请告诉我具体型号，我可以基于您提供的资料进行整理。
+- 如果您有 iPhone 相关的资料文件，也可以上传到 data/ 目录，我可以帮您查阅和总结。",results/case016-iphone9/trajectories/20261205-204836/glm-5_3-flash__case-016__r1.json,
