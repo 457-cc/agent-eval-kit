@@ -132,6 +132,7 @@ def main(argv=None) -> int:
 
     df = load_csv(results)
     out_dir = Path(args.out_dir) if args.out_dir else results.parent
+    out_dir.mkdir(parents=True, exist_ok=True)
 
     summary = build_summary(df)
     summary_path = out_dir / "summary.csv"
